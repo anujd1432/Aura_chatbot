@@ -1,0 +1,12 @@
+langchain
+langchain-groq
+load-dotenv
+langchain-huggingface
+sentence-transformers
+langchain_mistralai
+streamlit
+langchain
+langchain-core
+langchain-groq
+langchain-mistralai
+python-dotenv
