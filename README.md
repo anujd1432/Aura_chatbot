@@ -40,7 +40,8 @@
 <div align="center">
 <img src="https://raw.githubusercontent.com/anujd1432/aura-chatbot/main/assets/demo-placeholder.png" width="85%" alt="AURA demo screenshot" />
 
-<sub>📸 Replace this with a real screenshot/GIF of your running app — see <a href="#-adding-your-own-screenshots">Adding Screenshots</a> below.</sub>
+<sub>📸 Replace this with a real screenshot/GIF of your running app — see <a href="<img width="1881" height="944" alt="Screenshot 2026-07-31 190926_edited" src="https://github.com/user-attachments/assets/438cf7e9-8ccd-49fa-bae9-3d4fb9cc2ba6" />
+">Adding Screenshots</a> below.</sub>
 </div>
 
 <br/>
@@ -166,7 +167,7 @@ The app will open automatically at **`http://localhost:8501`** 🎉
 ` or `assets/demo.gif`.
 3. Replace the placeholder image URL near the top of this README with:
    ```md
- <img width="1881" height="944" alt="Screenshot 2026-07-31 190926_edited" src="https://github.com/user-attachments/assets/33eb8294-0b0f-44a2-a399-825f5cf89d8b" />
+ <img width="1550" height="728" alt="Screenshot 2026-07-31 191117_edited" src="https://github.com/user-attachments/assets/f561f776-6d9d-44d9-87f3-78f6c43dfc79" />
 
    ```
 
