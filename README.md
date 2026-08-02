@@ -162,10 +162,12 @@ The app will open automatically at **`http://localhost:8501`** 🎉
 ## 🖼️ Adding Your Own Screenshots
 
 1. Run the app locally and take a screenshot or screen-recording (GIF) of a conversation.
-2. Save it inside an `assets/` folder in your repo, e.g. `assets/demo.png` or `assets/demo.gif`.
+2. Save it inside an `assets/` folder in your repo, e.g. `<img width="1881" height="944" alt="Screenshot 2026-07-31 190926_edited" src="https://github.com/user-attachments/assets/b6dfc19f-438b-4bf6-acfd-786dd57f6e30" />
+` or `assets/demo.gif`.
 3. Replace the placeholder image URL near the top of this README with:
    ```md
-   ![AURA demo](./assets/demo.png)
+ <img width="1881" height="944" alt="Screenshot 2026-07-31 190926_edited" src="https://github.com/user-attachments/assets/33eb8294-0b0f-44a2-a399-825f5cf89d8b" />
+
    ```
 
 <br/>
